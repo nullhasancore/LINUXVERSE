@@ -1,0 +1,6 @@
+{
+  "name": "LINUXVERSE",
+  "description": "An interactive, visual Linux university and terminal simulation platform taking learners from zero to advanced Linux system administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
